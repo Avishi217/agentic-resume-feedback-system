@@ -1,0 +1,32 @@
+Easy|Python|What is a list in Python?
+Easy|Python|What is the difference between a list and a tuple?
+Easy|Java|What is the difference between JDK, JRE, and JVM?
+Easy|SQL|What is the difference between WHERE and HAVING?
+Easy|HTML|What is the purpose of HTML in web development?
+Easy|CSS|What is the difference between class and id in CSS?
+Easy|JavaScript|What is the difference between let, var, and const?
+Easy|Git|What is the use of git commit?
+Easy|General|What is Object Oriented Programming?
+Easy|General|Explain the concept of encapsulation.
+
+Medium|Python|What are decorators in Python?
+Medium|Python|What is the difference between shallow copy and deep copy?
+Medium|Java|What is inheritance in Java?
+Medium|SQL|Explain normalization in SQL.
+Medium|SQL|What are JOINS in SQL?
+Medium|HTML|What is the difference between HTML and HTML5?
+Medium|CSS|What is the box model in CSS?
+Medium|JavaScript|What is asynchronous programming in JavaScript?
+Medium|React|What is the purpose of React hooks?
+Medium|Git|What is branching in Git?
+
+Hard|Python|Explain generators in Python.
+Hard|Python|What is multithreading in Python?
+Hard|Machine Learning|What is the bias-variance tradeoff?
+Hard|Machine Learning|Explain overfitting and underfitting.
+Hard|SQL|How do indexes improve database performance?
+Hard|JavaScript|What is the event loop?
+Hard|React|Explain state management in React.
+Hard|General|How would you solve a difficult debugging problem?
+Hard|General|How do you optimize code for performance?
+Hard|General|Explain a real project where you solved a technical challenge.
