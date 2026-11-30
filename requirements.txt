@@ -1,0 +1,9 @@
+Flask
+PyMySQL
+pdfplumber
+python-docx
+PyMuPDF
+pytesseract
+Pillow
+reportlab
+google-genai
